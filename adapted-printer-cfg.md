@@ -1,4 +1,4 @@
-``
+```
 
 [include mainsail.cfg]
 
@@ -126,4 +126,4 @@ speed: 100
 
 [heater_fan stepstick_fan]
 pin: ar7
-``
+```
